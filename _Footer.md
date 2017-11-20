@@ -1,1 +1,1 @@
-[![Microchip](http://www.microchip.com/_images/logo.png)](http://www.microchip.com/design-centers/security-ics/cryptoauthentication/overview)
+[![Microchip](http://www.microchip.com/_images/logo.png)](http://www.microchip.com/) Google IOT Core with Secure Authentication [<img src="http://www.microchip.com/images/default-source/default-album/r1-mchp_security-shield-red_optimized.jpg" alt="CryptoAuthentication" height="56">](http://www.microchip.com/design-centers/security-ics/cryptoauthentication/overview)
