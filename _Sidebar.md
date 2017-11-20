@@ -1,0 +1,7 @@
+1. [[Home]]
+2. [[Getting Started]]
+   1. [[Hardware Setup]]
+   2. [[Root Certificates]]
+   3. [[Device Credentials for IoT Core]]
+3. [[Linux and Raspberry Pi]]
+4. [[Development Boards]]
