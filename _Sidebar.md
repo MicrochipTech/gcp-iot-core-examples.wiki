@@ -3,6 +3,7 @@
    1. [[Hardware Setup]]
    2. [[Root Certificates]]
    3. [[Device Credentials for IoT Core]]
+   4. [[Dynamic Configuration and Provisioning]]
 3. [[Development Boards]]
    1. [[ATSAMD21-XPRO]]
    2. [[ATSAMW25-XPRO]]
