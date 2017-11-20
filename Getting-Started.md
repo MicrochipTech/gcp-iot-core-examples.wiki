@@ -6,7 +6,7 @@ The first step as this is intended to interface with Google Cloud services is to
 
 After setting up your account, creating your first device registry, and first device it's time to choose the hardware platform that you'll be using. The examples are designed to work with a wide variety of hardware so check back as additional platforms are added. These platform's are listed in the [boards](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/boards) folder. 
 
-## Example
+## Examples
 
 ### Fan Controller
 
@@ -14,4 +14,8 @@ This example is a simple sensor interface that demonstrates data collection and 
 
 ## Configuration
 
-Configuration of the example is handled by [config.h](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/src/config.h) for example options and [config.c](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/src/config.c) for connection settings. The WIFI SSID, Password/PSK, project id, region id, registry name, and device name will need to be entered into 'config.c' before the example will be able to connect and transmit data.
+Configuration of the example is handled by [config.h](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/src/config.h) for example options and [config.c](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/src/config.c) for connection settings.
+
+* The WIFI SSID, Password/PSK, project id, region id, registry name, and device name will need to be entered into 'config.c' before the example will be able to connect and transmit data.
+* During boot the project will emit the public key (in PEM format) to the uart (the EDBG usb connection on the XPlained Pro boards will enummerate a CMSIS-DAP device for JTAG & a CDC device for debug. Drivers for the CDC interface should be installed by Atmel Studio).
+
