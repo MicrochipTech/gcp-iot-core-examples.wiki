@@ -1,1 +1,5 @@
-| [<img src="http://www.microchip.com/_images/logo.png" height="23">](http://www.microchip.com/) | **Google IOT Core with Secure Authentication** | [<img src="http://www.microchip.com/images/default-source/default-album/r1-mchp_security-shield-red_optimized.jpg" alt="CryptoAuthentication" height="23">](http://www.microchip.com/design-centers/security-ics/cryptoauthentication/overview) |
+<table bgcolor="white" border="0" width="100%"><tr>
+<td><a href="http://www.microchip.com/"><img src="http://www.microchip.com/_images/logo.png" height="56"></a></td>
+<td valign="middle"> <h2>Google IOT Core with Secure Authentication</h2></td>
+<td><a href="http://www.microchip.com/design-centers/security-ics/cryptoauthentication/overview"><img src="http://www.microchip.com/images/default-source/default-album/r1-mchp_security-shield-red_optimized.jpg" height="56"></a>
+</td></tr></table>
