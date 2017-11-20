@@ -1,7 +1,7 @@
 ## Part numbers for development boards
 
 ### Security Devices
-* ATECC508A & ATECC608A: [ATCRYPTOAUTH-XPRO-B](http://www.microchip.com/Developmenttools/ProductDetails.aspx?PartNO=ATCRYPTOAUTH-XPRO-B)
+* [ATCRYPTOAUTH-XPRO-B](http://www.microchip.com/Developmenttools/ProductDetails.aspx?PartNO=ATCRYPTOAUTH-XPRO-B) - Featuring ATECC508A & ATECC608A security ICs.
 
 ### Connectivity
 * [WINC1500](http://www.microchip.com/Developmenttools/ProductDetails.aspx?PartNO=ATWINC1500-XPRO)
