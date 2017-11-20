@@ -1,6 +1,8 @@
-## Examples and tools to setup a secure IOT node with Google IOT Core using cryptographic authentication devices from Microchip.
+Examples and tools to setup a secure IOT node with Google IOT Core using cryptographic authentication devices from Microchip.
 
 Hardware Featured
+
+For a complete list see [[Development Boards]].
 
 * Security Devices: [ATECC508A](http://www.microchip.com/wwwproducts/en/ATECC508A) or [ATECC608A](http://www.microchip.com/wwwproducts/en/ATECC608A)
 * Wireless: [WINC1500](http://www.microchip.com/wwwproducts/en/ATWINC1500)
