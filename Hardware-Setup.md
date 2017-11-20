@@ -15,7 +15,7 @@ _Detailed instructions for performing flash updates of the WINC1500 module can b
 Firmware 19.5.4 addresses VU#228519 - "WPA2 KRACK".
 
 1. Create the update project per the instructions in the update package
-2. Copy the Google Root Certs from [certs](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/certs) to '<winc_firmware_update_base>\<winc_firmware_update_project>\src\firmware\Tools\root_certificate_downloader\binary'
+2. Copy the Google Root Certs from [certs](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/certs) to `<winc_firmware_update_base>\<winc_firmware_update_project>\src\firmware\Tools\root_certificate_downloader\binary`
 3. Perform the update using the '<platform>_xplained_pro_firmware_update.bat' script
 4. If the certificates fail to load due to space constraints remove the certs that are unlikely to be used and rerun the update.
 
