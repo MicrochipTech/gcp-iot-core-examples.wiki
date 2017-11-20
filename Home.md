@@ -1,6 +1,10 @@
 Examples and tools to setup a secure IOT node with Google IOT Core using cryptographic authentication devices from Microchip.
 
-Hardware Featured
+### Have development boards? Get connected Now! 
+[[Getting Started]]
+
+
+### Hardware
 
 For a complete list see [[Development Boards]].
 
