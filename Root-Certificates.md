@@ -5,7 +5,7 @@ The WINC1500 module requires the Google root certificates to be loaded before it
 You will need an update project set up per the [WINC1500 Update Documentation](http://ww1.microchip.com/downloads/en/DeviceDoc/00002378A.pdf)
 
 ### Provided Certificates
-These certs have extracted from the office source: [Google Root Certs](https://pki.goog/roots.pem)
+These certs have extracted from the official source: [Google Root Certs](https://pki.goog/roots.pem)
 
 Because the official list of root certs is far too large to be loaded entirely only a subset of them have been provided here. These have been shown to work generally but if the 
 examples fail to connect adding the socket option "SO_SSL_BYPASS_X509_VERIF" will skip the certificate chain verification. If the example connects then it confirms the root certificate
