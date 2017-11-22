@@ -1,7 +1,7 @@
 ### Fan Controller Example
-<img src="images/samg555_fan_control_example.png" height="300">
+<img src="images/samg55_fan_control_example.png" height="300">
 
-#### Configuration [SAMG665](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/boards/samg55)
+#### Configuration [SAMG55](https://github.com/MicrochipTech/gcp-iot-core-examples/tree/master/boards/samg55)
 
 Uses these ASF modules
 
