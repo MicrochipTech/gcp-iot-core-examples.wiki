@@ -1,7 +1,7 @@
 1. [[Home]]
 2. [[Getting Started]]
    1. [[Hardware Setup]]
-   2. [[Crytoauth Xplained Configuration]]
+   2. [[Cryptoauth Xplained Configuration]]
    3. [[Root Certificates]]
    4. [[Device Credentials for IoT Core]]
    5. [[Dynamic Configuration and Provisioning]]
