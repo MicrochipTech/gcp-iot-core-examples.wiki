@@ -1,3 +1,12 @@
+### Software Setup
+
+1. Clone or Download the GCP IOT Core Example Demo. (See GitHub code tab)
+**Note**- *CryptoAuthlib is a submodule and is not automatically included and will need to be cloned recursively or downloaded separately from the kit software. If downloaded separately, the files will need to be placed in the \cryptoauthlib folder*
+2. Install Python 3
+3. Install a serial terminal emulator, like [**PuTTY**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
+4. Download the latest version of Atmel Studio (Atmel Studio 7)
+
+
 ## Infrastructure 
 
 The first step as this is intended to interface with Google Cloud services is to set up your account for use with IoT Core and creation of your first device registry for use with these examples. [Google's Getting Started Guide](https://cloud.google.com/iot/docs/how-tos/getting-started) details the steps required to configure the back-end for use with IoT devices.
