@@ -2,9 +2,10 @@
 
 1. Clone or Download the GCP IOT Core Example Demo. (See GitHub code tab)
 **Note**- *CryptoAuthlib is a submodule and is not automatically included and will need to be cloned recursively or downloaded separately from the kit software. If downloaded separately, the files will need to be placed in the \cryptoauthlib folder*
-2. Install Python 3
+2. Install Python 3.
+3. Install **Python packages (```pip install –r requirements.txt```)**. The requirements.txt is located in the scripts folder.
 3. Install a serial terminal emulator, like [**PuTTY**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
-4. Download the latest version of Atmel Studio (Atmel Studio 7)
+4. Download the latest version of Atmel Studio (Atmel Studio 7).
 
 
 ## Infrastructure 
